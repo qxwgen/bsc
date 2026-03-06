@@ -1,0 +1,9 @@
+The dependences used for the entire project are as follows:
+
+lxml
+tqdm
+absl-py
+easydict
+matplotlib
+pillow
+## pytesseract - used for text 
